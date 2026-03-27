@@ -1,0 +1,1206 @@
+    /* Estilização Geral */
+    :root {
+        --primaria: #000000;
+        --secundaria: #d63384;
+        /* Rosa do botão */
+        --fundo: #fdfdfd;
+        --texto-suave: #666;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        color: var(--primaria);
+        scroll-behavior: smooth;
+    }
+
+    /* Menu */
+    nav {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 20px;
+        background: white;
+        /* Cor sólida para o fundo da barra */
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        /* Esta sombra abaixo cria a linha de separação na parte de baixo da barra */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    /* Logo de Duas Cores */
+    .logo {
+        font-size: 26px;
+        /* Tamanho elegante para a logo */
+        font-weight: bold;
+        color: #1a1a2e;
+        /* Preto suave para "Thay" */
+    }
+
+    .nails-rosa {
+        color: var(--secundaria);
+        /* Rosa vibrante para "Nails" */
+        font-style: italic;
+        /* Opcional: Adiciona um charme extra */
+    }
+
+    /* Logo de Duas Cores (Thay Nails) */
+    nav .logo {
+        display: flex;
+        /* Garante que Thay e Nails fiquem na mesma linha */
+        align-items: center;
+        font-size: 26px;
+        /* Tamanho elegante para a logo */
+        font-weight: bold;
+        color: #1a1a2e;
+        /* Preto suave para "Thay" */
+    }
+
+    nav .logo .nails-rosa {
+        color: var(--secundaria);
+        /* Rosa vibrante para "Nails" */
+        font-style: italic;
+        /* Charrrme extra! */
+        margin-left: 5px;
+        /* Pequeno espaçamento entre Thay e Nails */
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        color: #333;
+        margin: 0 15px;
+        font-size: 14px;
+    }
+
+    .btn-agendar {
+        background: var(--secundaria);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 20px;
+        text-decoration: none;
+    }
+
+    /* Hero Section */
+    .hero {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 120px 20px;
+        background-color: #ffffff;
+    }
+
+    .tagline {
+        color: var(--secundaria);
+        font-weight: 600;
+        font-size: 14px;
+        letter-spacing: 2px;
+        display: block;
+        margin-bottom: 20px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        line-height: 1.1;
+        margin-bottom: 20px;
+        font-family: 'Playfair Display', serif;
+        /* Se tiver essa fonte, fica lindo */
+    }
+
+    .hero h1 span {
+        color: var(--secundaria);
+        font-style: italic;
+    }
+
+    .hero p {
+        color: #666;
+        font-size: 18px;
+        margin-bottom: 40px;
+        line-height: 1.6;
+    }
+
+    /* Botões do Hero */
+    .hero-btns {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .btn-principal {
+        background-color: var(--primaria);
+        color: white;
+        padding: 15px 30px;
+        border-radius: 30px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-secundario {
+        background-color: transparent;
+        color: var(--primaria);
+        padding: 15px 30px;
+        border-radius: 30px;
+        border: 1px solid #ddd;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-principal:hover {
+        background-color: #333;
+        transform: translateY(-3px);
+    }
+
+    .btn-secundario:hover {
+        background-color: #f9f9f9;
+        border-color: #bbb;
+        transform: translateY(-3px);
+    }
+
+    /* Responsividade para celular */
+    @media (max-width: 768px) {
+        .hero h1 {
+            font-size: 38px;
+        }
+
+        .hero-btns {
+            flex-direction: column;
+        }
+    }
+
+    /* Serviços */
+    .servicos {
+        padding: 50px 20px;
+        background: #f9f9f9;
+        text-align: center;
+    }
+
+    .grid-servicos {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Formulário */
+    .agendamento {
+        padding: 50px 20px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    /* Container Geral de Agendamento */
+    .agendamento-container {
+        background-color: #1a1a2e;
+        /* Azul escuro quase preto */
+        color: white;
+        padding: 80px 20px;
+    }
+
+    .agendamento-flex {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 50px;
+        flex-wrap: wrap;
+    }
+
+    /* Lado Esquerdo */
+    .info-agendamento {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    .subtitulo-agendamento {
+        color: #666;
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .titulo-agendamento {
+        font-size: 48px;
+        margin: 20px 0;
+        font-family: serif;
+    }
+
+    .info-agendamento p {
+        color: #aaa;
+        margin-bottom: 40px;
+    }
+
+    .diferenciais {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .item-diferencial {
+        display: flex;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .item-diferencial .icone {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 10px;
+        border-radius: 12px;
+        color: #d63384;
+    }
+
+    .item-diferencial strong {
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .item-diferencial p {
+        font-size: 13px;
+        margin: 0;
+    }
+
+    /* Formulário (Lado Direito) */
+    .card-formulario {
+        background: #252540;
+        /* Um tom levemente mais claro que o fundo */
+        padding: 40px;
+        border-radius: 25px;
+        width: 100%;
+        max-width: 450px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .campo {
+        margin-bottom: 20px;
+    }
+
+    .campo label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 13px;
+        color: #ccc;
+    }
+
+    .campo input,
+    .campo select {
+        width: 100%;
+        padding: 12px;
+        background: #2e2e4d;
+        border: 1px solid #3d3d5c;
+        border-radius: 12px;
+        color: white;
+    }
+
+    .btn-confirmar {
+        width: 100%;
+        background-color: var(--secundaria) !important;
+        /* Rosa do tema */
+        color: white;
+        padding: 15px;
+        border: none;
+        border-radius: 15px;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        /* Transição suave */
+        margin-top: 10px;
+    }
+
+    .btn-confirmar:hover {
+        background-color: #b52a6f !important;
+        /* Um rosa mais escuro ao passar o mouse */
+        transform: scale(1.02);
+        /* Leve aumento para indicar clique */
+        box-shadow: 0 5px 15px rgba(214, 51, 132, 0.4);
+    }
+
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    input,
+    select,
+    button {
+        padding: 12px;
+        border-radius: 5px;
+        border: 1px solid #ddd;
+    }
+
+    button {
+        background: var(--primaria);
+        color: white;
+        cursor: pointer;
+        border: none;
+    }
+
+    button:hover {
+        background: #333;
+    }
+
+    /*estilo inicial das seçoes*/
+    .hidden {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.8s ease-out;
+    }
+
+    /*estilo visivel*/
+    .show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Ajuste das Imagens dos Cards */
+    .card img {
+        width: 100%;
+        /* Ocupa toda a largura do card */
+        height: 250px;
+        /* Define uma altura fixa para todas */
+        object-fit: cover;
+        /* Faz a imagem cortar sem distorcer */
+        border-radius: 8px;
+        /* Bordinhas suaves igual ao vídeo */
+        margin-bottom: 15px;
+        transition: transform 0.3s ease;
+        /* Efeitozinho de zoom ao passar o mouse */
+    }
+
+    .card img:hover {
+        transform: scale(1.03);
+        /* Dá um charme quando o cliente passa o mouse */
+    }
+
+    .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: 空间-between;
+        transition: box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    html {
+        scroll-behavior: smooth;
+        /* Isso faz o scroll entre links internos ser suave */
+    }
+
+    /* Fundo escurecido do Modal */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(3px);
+    }
+
+    /* Caixa do Modal */
+    .modal-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 30px;
+        border-radius: 20px;
+        width: 90%;
+        max-width: 500px;
+        position: relative;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .close-modal {
+        position: absolute;
+        right: 20px;
+        top: 15px;
+        font-size: 28px;
+        cursor: pointer;
+        color: #aaa;
+    }
+
+    .modal-content h2 {
+        font-family: 'Playfair Display', serif;
+        color: #1a1a2e;
+    }
+
+    .modal-content label {
+        display: block;
+        margin: 15px 0 5px;
+        font-weight: bold;
+        font-size: 14px;
+    }
+
+    .modal-content input,
+    .modal-content textarea,
+    .modal-content select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #e0e0e0;
+        border-radius: 10px;
+        background: #fdfdfd;
+    }
+
+    .btn-enviar-avaliacao {
+        width: 100%;
+        background: #1a1a2e !important;
+        margin-top: 20px;
+        font-weight: bold;
+        text-transform: uppercase;
+    }
+
+    /* Estilo das Imagens dos Serviços */
+    .card img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+        /* Garante que a foto não fique esticada */
+        border-radius: 12px;
+        margin-bottom: 15px;
+    }
+
+    /* Modal Estilizado igual à imagem */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1001;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.6);
+        backdrop-filter: blur(5px);
+        /* Efeito de vidro atrás do modal */
+    }
+
+    .modal-content {
+        background-color: #fff;
+        margin: 5% auto;
+        padding: 40px;
+        border-radius: 25px;
+        /* Bordas bem arredondadas */
+        width: 90%;
+        max-width: 450px;
+        position: relative;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        text-align: left;
+        /* Mantém o texto alinhado à esquerda */
+    }
+
+    .campo-modal {
+        margin-bottom: 15px;
+    }
+
+    .campo-modal label {
+        display: block;
+        margin-bottom: 5px;
+        font-weight: 600;
+        font-size: 13px;
+        color: #333;
+    }
+
+    .campo-modal input,
+    .campo-modal textarea,
+    .campo-modal select {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #eee;
+        border-radius: 12px;
+        /* Inputs arredondados */
+        background: #f9f9fb;
+        box-sizing: border-box;
+    }
+
+    .btn-enviar-avaliacao {
+        width: 100%;
+        background: #1a1a2e !important;
+        /* Cor escura do botão */
+        color: white;
+        padding: 15px;
+        border-radius: 12px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        margin-top: 10px;
+    }
+
+    .close-modal {
+        position: absolute;
+        right: 25px;
+        top: 20px;
+        background: #f5f5f5;
+        width: 30px;
+        height: 30px;
+        line-height: 30px;
+        text-align: center;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 20px;
+    }
+
+    /* Estilização das Estatísticas */
+    .estatisticas {
+        background-color: #1a1a2e;
+        /* Fundo escuro igual à imagem */
+        padding: 60px 20px;
+        text-align: center;
+        color: white;
+    }
+
+    .estatisticas-grid {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+    }
+
+    .stat-item h2 {
+        color: #f06292;
+        /* Rosa vibrante para os números */
+        font-size: 42px;
+        margin: 0;
+        font-family: 'Playfair Display', serif;
+    }
+
+    .stat-item p {
+        color: #8a8aa3;
+        /* Cinza suave para os textos */
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    /* Ajuste responsivo para celulares */
+    @media (max-width: 600px) {
+        .stat-item h2 {
+            font-size: 32px;
+        }
+
+        .estatisticas {
+            padding: 40px 10px;
+        }
+    }
+
+    /* Container da Imagem para o Preço Flutuante */
+    .image-container {
+        position: relative;
+        width: 100%;
+    }
+
+    .badge-preco {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        background: white;
+        color: black;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: bold;
+        font-size: 14px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Informações do Card */
+    .card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        text-align: left;
+        /* Alinhado à esquerda igual à imagem */
+        display: flex;
+        flex-direction: column;
+    }
+
+    .card-info {
+        padding: 20px;
+        flex-grow: 1;
+    }
+
+    .card-info h3 {
+        margin: 0 0 10px 0;
+        font-family: 'Playfair Display', serif;
+        font-size: 20px;
+    }
+
+    .descricao {
+        color: #777;
+        font-size: 14px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    /* Rodapé do Card com Tempo e Botão */
+    .card-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: auto;
+    }
+
+    .tempo {
+        font-size: 13px;
+        color: #999;
+    }
+
+    .btn-card-agendar {
+        background: #1a1a2e !important;
+        /* Cor escura profunda */
+        color: white;
+        padding: 8px 25px;
+        border-radius: 25px;
+        border: none;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-card-agendar:hover {
+        background: #d63384 !important;
+        /* Muda para rosa ao passar o mouse */
+    }
+
+    /* Container de Avaliações */
+    .avaliacoes-container {
+        padding: 80px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        position: relative;
+    }
+
+    .avaliacoes-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        margin-bottom: 50px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .subtitulo-rosa {
+        color: #f06292;
+        font-size: 12px;
+        font-weight: bold;
+        letter-spacing: 2px;
+    }
+
+    .titulo-sessao {
+        font-size: 45px;
+        margin: 10px 0;
+        font-family: 'Playfair Display', serif;
+    }
+
+    .txt-suave {
+        color: #777;
+        font-size: 16px;
+    }
+
+    /* Botão Escrever Avaliação */
+    .btn-escrever {
+        background: transparent;
+        border: 1px solid #ddd;
+        color: rgb(0, 0, 0);
+        padding: 12px 25px;
+        border-radius: 30px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .btn-escrever:hover {
+        background-color: var(--secundaria);
+        /* Usa o rosa do seu site */
+        color: white;
+        /* Muda o texto para branco para dar contraste */
+        border-color: var(--secundaria);
+        transform: translateY(-2px);
+        /* Dá um leve pulinho para cima */
+        box-shadow: 0 5px 15px rgba(214, 51, 132, 0.3);
+        /* Adiciona uma sombra rosa suave */
+    }
+
+    .btn-escrever {
+        background: transparent;
+        border: 1px solid var(--secundaria);
+        color: var(--secundaria);
+        padding: 12px 25px;
+        border-radius: 30px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.4s ease;
+        /* Transição suave */
+    }
+
+    .btn-escrever:hover {
+        background-color: var(--secundaria);
+        /* Fica rosa ao passar o mouse */
+        color: white;
+        box-shadow: 0 8px 20px rgba(214, 51, 132, 0.3);
+        transform: translateY(-3px);
+    }
+
+    /* Grid de Depoimentos */
+    .depoimentos-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 25px;
+    }
+
+    .card-depoimento {
+        background: white;
+        padding: 35px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+        /* Sombra bem leve igual à imagem */
+        border: 1px solid #f0f0f0;
+    }
+
+    .estrelas {
+        font-size: 18px;
+        margin-bottom: 15px;
+        letter-spacing: 2px;
+    }
+
+    .card-depoimento h3 {
+        margin: 0 0 5px 0;
+        font-size: 18px;
+    }
+
+    .status-cliente {
+        color: #f06292;
+        font-size: 12px;
+        font-weight: bold;
+        display: block;
+        margin-bottom: 15px;
+    }
+
+    .card-depoimento p {
+        color: #666;
+        font-style: italic;
+        line-height: 1.6;
+        font-size: 15px;
+    }
+
+    /* Linha Rosa no final */
+    .divisor-rosa {
+        height: 4px;
+        background: #f06292;
+        width: 80%;
+        margin: 60px auto 0;
+        border-radius: 10px;
+        opacity: 0.6;
+    }
+
+    /* Garante que o card novo apareça suavemente */
+    #containerDepoimentos .card-depoimento {
+        animation: fadeIn 0.5s ease-out;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Estilização do Rodapé */
+    .footer-studio {
+        background-color: #11111d;
+        /* Tom levemente mais escuro que o agendamento */
+        color: white;
+        padding: 80px 20px 20px;
+    }
+
+    .footer-content {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+    }
+
+    .footer-col h3 {
+        font-size: 20px;
+        margin-bottom: 25px;
+        position: relative;
+    }
+
+    .footer-col h3::after {
+        content: '';
+        width: 40px;
+        height: 2px;
+        background: var(--secundaria);
+        /* Linha rosa decorativa */
+        position: absolute;
+        bottom: -10px;
+        left: 0;
+    }
+
+    .footer-col ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-col ul li {
+        margin-bottom: 12px;
+    }
+
+    .footer-col ul li a {
+        color: #aaa;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    .footer-col ul li a:hover {
+        color: var(--secundaria);
+        padding-left: 5px;
+    }
+
+    .footer-col p {
+        color: #aaa;
+        line-height: 1.6;
+        font-size: 14px;
+    }
+
+    .btn-mapa {
+        display: inline-block;
+        margin-top: 15px;
+        color: var(--secundaria);
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 13px;
+        border-bottom: 1px solid var(--secundaria);
+    }
+
+    .footer-bottom {
+        text-align: center;
+        margin-top: 60px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .footer-bottom p {
+        color: #555;
+        font-size: 12px;
+    }
+
+    /* Efeito de hover nas redes sociais */
+    .social-icon {
+        display: inline-block;
+        margin-right: 15px;
+        color: white;
+        text-decoration: none;
+        background: rgba(255, 255, 255, 0.05);
+        padding: 8px 15px;
+        border-radius: 20px;
+        font-size: 12px;
+        transition: 0.3s;
+    }
+
+    .social-icon:hover {
+        background: var(--secundaria);
+        transform: translateY(-3px);
+    }
+
+    .whatsapp-float {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        background-color: #25d366;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 50px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        font-weight: bold;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        z-index: 1000;
+        transition: transform 0.3s;
+    }
+
+    /* Remove bordas e decorações estranhas dos links do rodapé */
+    .footer-col .link-limpo {
+        text-decoration: none;
+        /* Remove o sublinhado */
+        color: #aaa;
+        /* Cor suave para combinar com o texto */
+        border: none !important;
+        /* Garante que não tenha borda */
+        box-shadow: none !important;
+        /* Remove qualquer sombra */
+        outline: none;
+        transition: 0.3s;
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .footer-col .link-limpo:hover {
+        color: var(--secundaria);
+        /* Fica rosa ao passar o mouse */
+        transform: translateX(5px);
+        /* Pequeno movimento para indicar que é clicável */
+    }
+
+    .info-item p {
+        margin: 5px 0;
+        color: #aaa;
+    }
+    /* Container do Carrossel */
+.carousel-wrapper {
+    overflow: hidden; /* Esconde o que sobra */
+    padding: 20px 0;
+}
+
+.depoimentos-grid {
+    display: flex; /* Alinha em linha horizontal */
+    gap: 25px;
+    overflow-x: auto; /* Permite scroll manual em touch */
+    scroll-behavior: smooth; /* Deslize suave */
+    scrollbar-width: none; /* Esconde barra no Firefox */
+    padding: 10px;
+}
+
+.depoimentos-grid::-webkit-scrollbar {
+    display: none; /* Esconde barra no Chrome/Safari */
+}
+
+.card-depoimento {
+    min-width: 320px; /* Garante que o card não esprema */
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    flex-shrink: 0; /* Impede de diminuir de tamanho */
+}
+
+/* Botões de Navegação */
+.nav-carousel {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-scroll {
+    background: white;
+    color: var(--primaria);
+    border: 1px solid  #f06292;;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-scroll:hover {
+    background: var(--secundaria);
+    color: white;
+    border-color: var(--secundaria);
+}
+/* Container dos Toasts */
+.toast-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 9999;
+}
+
+/* Estilo do Alerta Elegante */
+.toast {
+    background: white;
+    color: #333;
+    padding: 16px 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--secundaria); /* Barrinha rosa lateral */
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 500;
+    animation: slideIn 0.5s ease forwards, fadeOut 0.5s ease forwards 3.5s;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+/* Customização da Barra de Rolagem (Scrollbar) */
+
+/* 1. Define a largura da barra */
+::-webkit-scrollbar {
+    width: 12px; /* Largura da barra vertical */
+    height: 12px; /* Altura da barra horizontal (se houver) */
+}
+
+/* 2. Estiliza o "Fundo" da barra (a parte que fica parada) */
+::-webkit-scrollbar-track {
+    background: #f1f1f1; /* Um cinza bem claro para destacar o rosa */
+    border-radius: 10px; /* Bordas arredondadas para um visual suave */
+}
+
+/* 3. Estiliza o "Polegar" da barra (a parte que você arrasta) */
+::-webkit-scrollbar-thumb {
+    background: var(--secundaria); /* O rosa vibrante que definimos nas variáveis */
+    border-radius: 10px; /* Bordas arredondadas para combinar com os botões */
+    border: 2px solid #f1f1f1; /* Cria um pequeno espaçamento para a barra não ficar "grudada" no canto */
+}
+
+/* 4. Estiliza o "Polegar" quando você passa o mouse por cima */
+::-webkit-scrollbar-thumb:hover {
+    background: #b52a6f; /* Um rosa um pouco mais escuro para indicar interação */
+}
+/* Nova Hotbar Premium */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: rgba(255, 255, 255, 0.85); /* Fundo semi-transparente */
+    backdrop-filter: blur(10px); /* Efeito de vidro fosco */
+    -webkit-backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(214, 51, 132, 0.1); /* Linha rosa bem sutil */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+/* Estilo dos Links */
+.nav-links a {
+    text-decoration: none;
+    color: #1a1a2e;
+    margin: 0 20px;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* Linha rosa que aparece embaixo do link ao passar o mouse */
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--secundaria);
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.nav-links a:hover {
+    color: var(--secundaria);
+}
+
+/* Botão de Agendar dentro da Nav */
+.btn-nav-agendar {
+    background: var(--secundaria);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(214, 51, 132, 0.2);
+}
+
+.btn-nav-agendar:hover {
+    background: #b52a6f;
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(214, 51, 132, 0.3);
+}
+/* Ajustes para Celular e Tablet */
+@media (max-width: 768px) {
+    
+    /* 1. Navbar: Garante que a logo e o botão não batam um no outro */
+    nav {
+        padding: 10px 15px;
+        justify-content: space-between;
+    }
+    
+    .nav-links {
+        display: none; /* Esconde os links de texto para não embolar no celular */
+    }
+
+    /* 2. Hero: Diminui o texto para não quebrar a tela */
+    .hero {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 32px !important; /* Tamanho confortável para celular */
+        line-height: 1.2;
+    }
+
+    /* 3. Grades (Serviços e Estatísticas): Um item por vez */
+    .grid-servicos, .estatisticas-grid {
+        grid-template-columns: 1fr !important; /* Força ficar um embaixo do outro */
+        gap: 15px;
+        padding: 15px;
+    }
+
+    /* 4. Carrossel: Ajusta o tamanho do card para caber na tela */
+    .card-depoimento {
+        min-width: 280px; 
+        margin-right: 10px;
+    }
+
+    /* 5. Agendamento: Ajusta o formulário para não ficar apertado */
+    .agendamento-container {
+        margin: 10px;
+        padding: 20px;
+    }
+
+    input, select, textarea {
+        width: 100% !important; /* Garante que os campos ocupem a largura toda */
+        box-sizing: border-box;
+    }
+
+    /* 6. Footer: Centraliza tudo para o celular */
+    .footer-content {
+        grid-template-columns: 1fr !important;
+        text-align: center;
+    }
+
+    .footer-col {
+        margin-bottom: 30px;
+    }
+}

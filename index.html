@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thay Nails - Studio Premium</title>
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/833/833472.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Thay <span class="nails-rosa">Nails</span></div>
+
+        <div class="nav-links">
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#avaliacoes">Avaliações</a>
+            <a href="#contato">Contato</a>
+        </div>
+
+        <div class="nav-actions">
+            <a href="#agendar" class="btn-nav-agendar">Agendar Agora</a>
+        </div>
+    </nav>
+
+    <section class="hero hidden" id="inicio">
+        <div class="hero-content">
+            <span class="tagline">• STUDIO PREMIUM DE UNHAS</span>
+            <h1>Beleza e cuidado<br>para suas <span>unhas</span></h1>
+            <p>Transforme suas unhas em verdadeiras obras de arte.<br>
+                Atendimento personalizado com produtos de alta qualidade.</p>
+
+            <div class="hero-btns">
+                <button class="btn-principal" onclick="document.getElementById('agendar').scrollIntoView()">Agendar
+                    Horário →</button>
+                <button class="btn-secundario" onclick="document.getElementById('servicos').scrollIntoView()">Ver
+                    Serviços</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="servicos hidden" id="servicos">
+        <div class="grid-servicos">
+            <div class="card">
+                <div class="image-container">
+                    <img src="https://i.pinimg.com/1200x/2c/54/32/2c543259736e2bb86f016a108ef72999.jpg"
+                        alt="banho de gel">
+                    <span class="badge-preco">R$ 80</span>
+                </div>
+                <div class="card-info">
+                    <h3>Banho de gel</h3>
+                    <p class="descricao">Banho em gel com secagem em cabine UV, duração de até 3
+                        semanas garantido sua beleza.</p>
+                    <div class="card-footer">
+                        <span class="tempo">🕒 2h 10min</span>
+                        <button class="btn-card-agendar" onclick="preencherServico('banho de gel')">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="image-container">
+                    <img src="https://i.pinimg.com/736x/e9/7d/e7/e97de72657757f84bc1881a77da7aef6.jpg"
+                        alt="Alongamento">
+                    <span class="badge-preco">R$ 120</span>
+                </div>
+                <div class="card-info">
+                    <h3>Alongamento</h3>
+                    <p class="descricao">Alongamento resistente com acrigel, perfeito para quem quer unhas longas e
+                        elegantes.</p>
+                    <div class="card-footer">
+                        <span class="tempo">🕒 2h 30min</span>
+                        <button class="btn-card-agendar" onclick="preencherServico('Alongamento')">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="image-container">
+                    <img src="https://i.pinimg.com/736x/14/18/a8/1418a808c8b91b8d8461d722fe1b43a3.jpg"
+                        alt="Manutenção Alongamento">
+                    <span class="badge-preco">R$ 100</span>
+                </div>
+                <div class="card-info">
+                    <h3>Manutenção Alongamento</h3>
+                    <p class="descricao">Manutenção de alongamento com acrigel, renova a durabilidade e beleza das
+                        unhas.
+                    </p>
+                    <div class="card-footer">
+                        <span class="tempo">🕒 2h 20min</span>
+                        <button class="btn-card-agendar"
+                            onclick="preencherServico('Manutenção Alongamento')">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="image-container">
+                    <img src="https://i.pinimg.com/736x/6a/9b/da/6a9bda67de527671e1f710d260efe68b.jpg"
+                        alt="Esmaltação em Gel">
+                    <span class="badge-preco">R$ 50</span>
+                </div>
+                <div class="card-info">
+                    <h3>Esmaltação em Gel</h3>
+                    <p class="descricao">Esmaltação com gel, brilho intenso e durabilidade de até 2 semanas, ideal para
+                        quem busca praticidade e beleza.
+                    </p>
+                    <div class="card-footer">
+                        <span class="tempo">🕒 2h 10min</span>
+                        <button class="btn-card-agendar"
+                            onclick="preencherServico('Esmaltação em Gel')">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="image-container">
+                    <img src="https://i.pinimg.com/736x/e2/d9/63/e2d963a42527387024818c06a75670d7.jpg"
+                        alt="Manutenção banho de gel ">
+                    <span class="badge-preco">R$ 80</span>
+                </div>
+                <div class="card-info">
+                    <h3>Manutenção banho de gel </h3>
+                    <p class="descricao">Manutenção do banho de gel com acrigel, para renova a durabilidade e beleza das
+                        unhas.
+                    </p>
+                    <div class="card-footer">
+                        <span class="tempo">🕒 2h 10min</span>
+                        <button class="btn-card-agendar"
+                            onclick="preencherServico('Manutenção Banho de Gel')">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="image-container">
+                    <img src="https://www.coloramaesmaltes.com.br/-/media/Project/Loreal/Brand-Sites/Essie/MASTER/DMI/articles/tips_trends/2024/unha-natural/Mos-com-unhas-naturais-apoiadas.jpg?h=600&w=600&la=en&hash=D89B6BBE04D43F7DD318B2F21B1CC87C6ED87501"
+                        alt="Remoção">
+                    <span class="badge-preco">R$ 30</span>
+                </div>
+                <div class="card-info">
+                    <h3>Remoção</h3>
+                    <p class="descricao">Remova com segurança e sem danificar suas unhas naturais, garantindo saúde e
+                        beleza.
+                    </p>
+                    <div class="card-footer">
+                        <span class="tempo">🕒 1h 10min</span>
+                        <button class="btn-card-agendar" onclick="preencherServico('Remoção')">Agendar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="estatisticas hidden">
+        <div class="estatisticas-grid">
+            <div class="stat-item">
+                <h2>500+</h2>
+                <p>Clientes Atendidas</p>
+            </div>
+            <div class="stat-item">
+                <h2>3+</h2>
+                <p>Anos de Experiência</p>
+            </div>
+            <div class="stat-item">
+                <h2>6</h2>
+                <p>Serviços Disponíveis</p>
+            </div>
+            <div class="stat-item">
+                <h2>4.9</h2>
+                <p>Avaliação Média</p>
+            </div>
+        </div>
+    </section>
+    <section class="avaliacoes-container hidden" id="avaliacoes">
+        <div class="avaliacoes-header">
+            <div>
+                <span class="subtitulo-rosa">—— AVALIAÇÕES</span>
+                <h2 class="titulo-sessao">O que nossas clientes dizem</h2>
+            </div>
+            <div class="nav-carousel">
+                <button class="btn-scroll" onclick="scrollCarousel(-1)">❮</button>
+                <button class="btn-scroll" onclick="scrollCarousel(1)">❯</button>
+            </div>
+        </div>
+
+        <div class="carousel-wrapper">
+            <div class="depoimentos-grid" id="containerDepoimentos">
+                <div class="card-depoimento">
+                    <div class="estrelas">★★★★★</div>
+                    <h3>Ana Beatriz</h3>
+                    <span class="status-cliente">Cliente Frequente</span>
+                    <p>"Melhor studio de unhas da região! Sempre saio de lá me sentindo maravilhosa."</p>
+                </div>
+                <div class="card-depoimento">
+                    <div class="estrelas">★★★★★</div>
+                    <h3>Camila Santos</h3>
+                    <span class="status-cliente">Cliente Verificada</span>
+                    <p>"Fiz unhas em gel e duraram mais de 3 semanas! Qualidade incrível."</p>
+                </div>
+                <div class="card-depoimento">
+                    <div class="estrelas">★★★★★</div>
+                    <h3>Julia Ferreira</h3>
+                    <span class="status-cliente">Cliente Verificada</span>
+                    <p>"A francesinha ficou perfeita! Recomendo para todas as minhas amigas."</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <button class="btn-escrever" onclick="abrirModal()">Escrever Avaliação</button>
+        </div>
+    </section>
+
+    <div class="divisor-rosa"></div>
+    </section>
+
+    <div id="modalAvaliacao" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="fecharModal()">&times;</span>
+            <h2 style="font-family: serif; color: #1a1a2e; margin-top: 0;">Sua Opinião</h2>
+            <p style="color: #666; font-size: 14px;">Conte como foi sua experiência no Studio Thay Nails.</p>
+
+            <form id="formAvaliacao">
+                <div class="campo-modal">
+                    <label>Seu Nome</label>
+                    <input type="text" placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="campo-modal">
+                    <label>Sua Experiência</label>
+                    <textarea placeholder="Conte como foi..." rows="4" style="resize: none;"></textarea>
+                </div>
+
+                <div class="campo-modal">
+                    <label>Nota</label>
+                    <select>
+                        <option>★★★★★ - Excelente</option>
+                        <option>★★★★☆ - Muito Bom</option>
+                        <option>★★★☆☆ - Bom</option>
+                        <option>★★☆☆☆ - Regular</option>
+                        <option>★☆☆☆☆ - Ruim</option>
+                    </select>
+                </div>
+
+                <div class="campo-modal">
+                    <label>Envie uma foto (opcional)</label>
+                    <input type="file" class="file-input">
+                </div>
+
+                <button type="submit" class="btn-enviar-avaliacao">Enviar Avaliação</button>
+            </form>
+        </div>
+    </div>
+
+    </section>
+    <section class="agendamento-container hidden" id="agendar">
+        <div class="agendamento-flex">
+
+            <div class="info-agendamento">
+                <span class="subtitulo-agendamento">—— AGENDAMENTO</span>
+                <h2 class="titulo-agendamento">Agende agora<br>seu horário</h2>
+                <p>Escolha o serviço, data e horário que preferir. Responderemos rapidamente!</p>
+
+                <div class="diferenciais">
+                    <div class="item-diferencial">
+                        <div class="icone">🛡️</div>
+                        <div>
+                            <strong>Higiene Garantida</strong>
+                            <p>Todos os materiais são esterilizados e descartáveis.</p>
+                        </div>
+                    </div>
+                    <div class="item-diferencial">
+                        <div class="icone">❤️</div>
+                        <div>
+                            <strong>Atendimento com Carinho</strong>
+                            <p>Cada cliente recebe atenção exclusiva e personalizada.</p>
+                        </div>
+                    </div>
+                    <div class="item-diferencial">
+                        <div class="icone">🕒</div>
+                        <div>
+                            <strong>Pontualidade</strong>
+                            <p>Respeitamos seu tempo. Horário marcado, horário cumprido.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card-formulario">
+                <form id="formAgendamento">
+                    <div class="campo">
+                        <label>Seu Nome</label>
+                        <input type="text" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="campo">
+                        <label>Data</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="campo">
+                        <label>Horário</label>
+                        <select required>
+                            <option value="">Escolha um horário</option>
+                            <option>09:00</option>
+                            <option>09:30</option>
+                            <option>10:00</option>
+                            <option>10:30</option>
+                            <option>11:00</option>
+                            <option>11:30</option>
+                            <option>12:00</option>
+                            <option>12:30</option>
+                            <option>13:00</option>
+                            <option>13:30</option>
+                            <option>14:00</option>
+                            <option>14:30</option>
+                            <option>15:00</option>
+                            <option>15:30</option>
+                            <option>16:00</option>
+                            <option>16:30</option>
+                            <option>17:00</option>
+                            <option>17:30</option>
+                            <option>18:00</option>
+                        </select>
+                    </div>
+                    <div class="campo">
+                        <label>Serviço</label>
+                        <select id="selectServico" required>
+                            <option value="">Escolha um serviço</option>
+                            <option value="stiletto">Banho de gel - R$80</option>
+                            <option value="decorada">Alongamento - R$120</option>
+                            <option value="francesinha">Manutenção Alongamento - R$100</option>
+                            <option value="francesinha">Esmaltação em Gel - R$50</option>
+                            <option value="francesinha">Manutenção banho de gel - R$80</option>
+                            <option value="francesinha">Remoção - R$30</option>
+                        </select>
+                    </div>
+                    <form id="formAgendamento">
+                        <button type="submit" class="btn-confirmar">Confirmar Agendamento</button>
+                    </form>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer-studio hidden" id="contato">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h2 class="logo-footer">Thay Nails</h2>
+                <p>Especialista em embelezamento de unhas e cuidados premium. Transformando sua autoestima através do
+                    detalhe.</p>
+                <div class="redes-sociais">
+                    <a href="https://www.instagram.com/thay.silvestre_nails/" class="social-icon">Instagram</a>
+                    <a href="https://api.whatsapp.com/send/?phone=5561984870533&text=" class="social-icon">WhatsApp</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#avaliacoes">Avaliações</a></li>
+                    <li><a href="#agendar">Agendar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Informações</h3>
+                <div class="info-item">
+                    <a href="https://maps.app.goo.gl/seu-link-aqui" target="_blank" class="link-limpo">
+                        📍 Novo gama - Lunabel - GO
+                    </a>
+                </div>
+                <div class="info-item">
+                    <p>⏰ Seg - Sáb: 09h às 18h</p>
+                </div>
+            </div>
+    </footer>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <div id="toast-container" class="toast-container"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
